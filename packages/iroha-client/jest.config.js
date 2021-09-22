@@ -14,6 +14,7 @@ const config = {
     modulePathIgnorePatterns: ['/dist/'],
     moduleNameMapper: {
         '^@iroha2/data-model': '<rootDir>/../iroha-data-model/src/lib.ts',
+        '^@iroha2/i64-fixnum': '<rootDir>/../iroha-i64-fixnum/src/lib.ts',
     },
 };
 
