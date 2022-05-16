@@ -1,6 +1,6 @@
 {
   "name": "@iroha2/data-model",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "main": "src/lib.ts",
   "publishConfig": {
     "main": "dist/lib.cjs.js",
@@ -14,34 +14,24 @@
   "scripts": {
     "test": "vitest run",
     "build:tsc": "tsc",
-    "gulpts": "gulp --require esbuild-register -f gulpfile.ts",
-    "compile:input": "pnpm gulpts -- compile_input",
-    "compile:output": "pnpm gulpts -- compile_output"
+    "codegen": "esno etc/codegen"
   },
   "dependencies": {
     "@iroha2/i64-fixnum": "workspace:^0.3.0",
     "@scale-codec/definition-runtime": "^2.0.0"
   },
   "devDependencies": {
+    "@iroha2/data-model-schema": "workspace:^0.1.0",
     "@iroha2/dev-iroha-bins": "workspace:^0.0.0",
     "@scale-codec/definition-compiler": "^2.1.0",
     "@scale-codec/util": "^1.0.0",
     "@types/debug": "^4.1.7",
-    "@types/gulp": "^4.0.9",
-    "@types/lodash-es": "^4.17.5",
-    "axios": "^0.24.0",
     "case": "^1.6.3",
     "chalk": "4.1.2",
     "consola": "^2.15.3",
-    "debug": "^4.3.3",
-    "esbuild": "^0.14.27",
-    "esbuild-register": "^3.3.2",
+    "debug": "^4.3.4",
+    "esno": "^0.12.1",
     "execa": "5.1.1",
-    "gulp": "^4.0.2",
-    "immutable": "^4.0.0",
-    "lodash-es": "^4.17.21",
-    "node-fetch": "^3.1.0",
-    "type-fest": "^2.12.0",
-    "vitest": "^0.8.1"
+    "immutable": "^4.0.0"
   }
 }

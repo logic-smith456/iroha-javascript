@@ -1,0 +1,31 @@
+{
+  "name": "@iroha2/data-model-schema",
+  "version": "0.1.0",
+  "description": "Data model schema related utilities",
+  "main": "src/lib.ts",
+  "files": [
+    "src"
+  ],
+  "license": "Apache 2.0",
+  "scripts": {
+    "test": "vitest run",
+    "compile": "esno etc/compile"
+  },
+  "dependencies": {
+    "@scale-codec/definition-runtime": "^2.0.0"
+  },
+  "devDependencies": {
+    "@iroha2/dev-iroha-bins": "workspace:^0.0.0",
+    "@scale-codec/definition-compiler": "^2.1.0",
+    "@scale-codec/util": "^1.0.0",
+    "@types/debug": "^4.1.7",
+    "case": "^1.6.3",
+    "chalk": "4.1.2",
+    "consola": "^2.15.3",
+    "debug": "^4.3.4",
+    "esno": "^0.12.1",
+    "execa": "5.1.1",
+    "immutable": "^4.0.0",
+    "type-fest": "^2.12.0"
+  }
+}
